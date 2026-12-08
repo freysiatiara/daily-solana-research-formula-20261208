@@ -1,6 +1,8 @@
-# The Daily Solana Research Formula
+# daily-solana-research-formula-20261208
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![make.fun bounty](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/freysiatiara/daily-solana-research-formula-20261208/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/freysiatiara/daily-solana-research-formula-20261208/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 [![entry](https://img.shields.io/badge/entry-589%20chars-brightgreen)](./main.py)
 
 A practical AI workflow formula that automates daily Solana market research
